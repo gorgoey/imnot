@@ -144,9 +144,8 @@
         "blocks": {
           "announcement-bar-0": {
             "type": "announcement",
-            "disabled": true,
             "settings": {
-              "text": "SHOP ARCHIVE SALE UP TO 40% OFF",
+              "text": "FREE SHIPPING ON ORDERS OF $350 USD OR MORE",
               "text_alignment": "center",
               "color_scheme": "accent-2",
               "link": "shopify://collections/archive-sale"
