@@ -144,6 +144,7 @@
         "blocks": {
           "announcement-bar-0": {
             "type": "announcement",
+            "disabled": true,
             "settings": {
               "text": "SHOP ARCHIVE SALE UP TO 40% OFF",
               "text_alignment": "center",
