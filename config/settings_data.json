@@ -150,21 +150,10 @@
               "color_scheme": "accent-2",
               "link": "shopify://collections/archive-sale"
             }
-          },
-          "9351c1e9-ca8c-499a-ab7c-546d89267368": {
-            "type": "announcement",
-            "disabled": true,
-            "settings": {
-              "text": "Shop archive sale up to 40% off",
-              "text_alignment": "center",
-              "color_scheme": "accent-1",
-              "link": "shopify://collections/archive-sale"
-            }
           }
         },
         "block_order": [
-          "announcement-bar-0",
-          "9351c1e9-ca8c-499a-ab7c-546d89267368"
+          "announcement-bar-0"
         ],
         "custom_css": [],
         "settings": {}
